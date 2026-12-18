@@ -49,3 +49,19 @@ it should automatically return back to the starting point.
 
 Review the full report with generated transcript, photo, and summary in the Reports inbox or export as TXT, JSON, or HTML.
 
+
+
+
+Change-log since Milestone 3: 
+
+Fixed a few glitches in movement and speech
+
+Adjusted Center of Gravity (CG) on the robot to maintain balance while travelling.
+
+Added more details to the website, mentioned impact in Al Dhafra and how its sustainable (More pitch slides in the introductory slides during the beginning)
+
+Added a UAE color theme
+
+Fixed UI glitches in mobile phones due to their aspect ratio
+
+Rewrote the About page and added details to pages: Robot stats and Troubleshooting.
