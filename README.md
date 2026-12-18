@@ -34,7 +34,7 @@ Gemini models for summarizing and generating reports, as well as voice/TTS for t
 
 Testing and Demo Notes:
 
-Patient 1 in the demo video: A friend role-played as the nurse with a dummy patient that he also voice acted
+Patient 1 in the demo video: I role-played as the nurse with a dummy patient that I also voice acted
 
 Patient 2 in the demo video: Tested with two volunteers, my mother acting as the nurse and my sister as the patient.
 
